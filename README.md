@@ -22,3 +22,4 @@ pytest tests/unit
 Built and validated via [Tekton](https://tekton.dev) Pipelines running in the Fawkes cluster (see [paruff/fawkes#1659](https://github.com/paruff/fawkes/issues/1659) and related issues), not GitHub Actions. On a successful build, the pipeline opens a PR against [paruff/python-fawkes-path-gitops](https://github.com/paruff/python-fawkes-path-gitops) to bump the deployed image tag; ArgoCD syncs it to the cluster.
 
 Every push to `main` is built and promoted to staging by the Fawkes golden path.
+
