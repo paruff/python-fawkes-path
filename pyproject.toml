@@ -10,7 +10,7 @@ name = "python-fawkes-path"
 # runs from the checked-out tree with `uvicorn app.main:app`.
 # When release automation is enabled for this repo, configure release-please
 # with `release-type: python` so it bumps this field and the changelog together.
-version = "0.1.6"
+version = "0.1.7"
 description = "Minimal FastAPI service that validates the Fawkes platform pipeline end to end"
 readme = "README.md"
 license = { file = "LICENSE" }

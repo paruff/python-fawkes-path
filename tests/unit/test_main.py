@@ -14,7 +14,7 @@ def test_root():
     assert response.status_code == 200
     data = response.json()
     assert data["message"] == "Hello from the python-fawkes-path!"
-    assert data["version"] == "0.1.6"
+    assert data["version"] == "0.1.7"
 
 
 @pytest.mark.unit
@@ -37,7 +37,7 @@ def test_info():
     assert response.status_code == 200
     data = response.json()
     assert data["service"] == "python-fawkes-path"
-    assert data["version"] == "0.1.6"
+    assert data["version"] == "0.1.7"
 
 
 @pytest.mark.unit
