@@ -1,0 +1,7 @@
+site_name: python-fawkes-path
+site_description: Minimal FastAPI service used to validate the Fawkes golden path end to end
+repo_url: https://github.com/paruff/python-fawkes-path
+nav:
+  - Home: index.md
+plugins:
+  - techdocs-core
