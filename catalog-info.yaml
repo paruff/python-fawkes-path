@@ -24,7 +24,8 @@ metadata:
   name: python-fawkes-path
   description: Minimal hello-world FastAPI service validating the full deployment pipeline with OTEL tracing and Prometheus metrics
   annotations:
-    github.com/project-slug: paruff/fawkes
+    github.com/project-slug: paruff/python-fawkes-path
+    backstage.io/techdocs-ref: dir:.
     argocd/app-name: python-fawkes-path
   tags:
     - python
