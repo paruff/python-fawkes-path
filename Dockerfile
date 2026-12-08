@@ -8,6 +8,9 @@ WORKDIR /build
 
 COPY requirements.txt .
 RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
+# GATE CHECK ONLY (fawkes #1805): a package with a known fixed HIGH CVE
+# (CVE-2022-29217, fixed in PyJWT 2.4.0). Trivy must fail this build. Never merge.
+RUN pip install --no-cache-dir --prefix=/install PyJWT==1.7.1
 
 # --- Runtime stage ---
 FROM python:3.13.15-slim AS runtime
