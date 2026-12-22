@@ -18,7 +18,7 @@ GitOps delivery, and observability. It is not a product feature.
 
 Tekton in the Fawkes cluster builds, scans and tests every push to `main`.
 A successful run opens a pull request against
-[python-fawkes-path-gitops](https://github.com/paruff/python-fawkes-path-gitops)
+[python-fawkes-path-gitops](https://github.com/uFawkes/python-fawkes-path-gitops)
 to bump the image tag. Argo CD syncs it, and Argo Rollouts deploys it as a canary
 checked by a Prometheus error-rate analysis.
 

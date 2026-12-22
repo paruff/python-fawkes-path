@@ -61,7 +61,7 @@ configuration. It does not cover:
   images. Report upstream vulnerabilities to those projects; we update pinned
   versions when upstream patches are available.
 - **Deployments built from modified configuration.**
-- **[paruff/python-fawkes-path-gitops](https://github.com/paruff/python-fawkes-path-gitops)**
+- **[uFawkes/python-fawkes-path-gitops](https://github.com/uFawkes/python-fawkes-path-gitops)**
   — the desired-state manifests for this service live there and carry their
   own security policy.
 - **The rest of the Fawkes suite** — each repo carries its own security policy.
